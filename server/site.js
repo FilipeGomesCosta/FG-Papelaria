@@ -92,7 +92,8 @@ async function paginaPrincipal(_req, res) {
   const verificacao = config.googleVerificacao
     ? `<meta name="google-site-verification" content="${escHtml(config.googleVerificacao)}">`
     : '';
-  res.type('html').set('Cache-Control', 'no-cache').send(preencher(tpl, { ...vals, GOOGLE_VERIFICACAO: verificacao, JSON_LD: jsonLd(loja) }));
+  const html = preencher(tpl, { ...vals, JSON_LD: jsonLd(loja) }).replace('<!--GOOGLE_VERIFICACAO-->', verificacao);
+  res.type('html').set('Cache-Control', 'no-cache').send(html);
 }
 
 async function paginaLegal(arquivo, req, res) {
