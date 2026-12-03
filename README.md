@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Site vitrine + área do lojista — design reference
 
 This is a design mockup created in a visual design tool, exported as a
@@ -27,3 +28,6 @@ reference a script puts together while the page runs (for example
 
 Serve the folder (e.g. `python3 -I -m http.server`) and open `Main.dc.html`;
 some browsers block the scripts over file://.
+=======
+# FG-Papelaria
+>>>>>>> 9b8abe4777a2ea8760322155399b208a0f648b6c
