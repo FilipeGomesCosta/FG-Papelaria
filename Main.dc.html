@@ -2,7 +2,27 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>FG Papelaria — vitrine e área do lojista</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FG Papelaria | Papelaria, informática e xerox no Novo Aleixo, Manaus</title>
+<meta name="description" content="Papelaria, informática, brinquedos, material de expediente, descartáveis e xerox no Novo Aleixo, em Manaus. Escolha na vitrine e fale com a FG Papelaria pelo WhatsApp.">
+<meta name="keywords" content="papelaria Novo Aleixo, papelaria Manaus, xerox Novo Aleixo, impressão, plastificação, encadernação, material escolar Manaus">
+<link rel="canonical" href="%%SITE_URL%%/">
+<meta name="theme-color" content="#FFE500">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="FG Papelaria">
+<meta property="og:title" content="FG Papelaria | Sempre colaborando para seu dia a dia">
+<meta property="og:description" content="Papelaria, informática, brinquedos e xerox no Novo Aleixo, Manaus. Escolha na vitrine e chame no WhatsApp.">
+<meta property="og:url" content="%%SITE_URL%%/">
+<meta property="og:image" content="%%SITE_URL%%/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da FG Papelaria em fundo amarelo">
+<meta name="twitter:card" content="summary_large_image">
+%%GOOGLE_VERIFICACAO%%
+<script type="application/ld+json">%%JSON_LD%%</script>
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
@@ -38,7 +58,7 @@ input,select,textarea,button{font:inherit;color:inherit}
   <header style="background: #FFFFFF; border-bottom: 2px solid #161616; position: relative; z-index: 2">
     <div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
       <a href="#inicio" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
-        <img src="./assets/c08609482cfc01a3cb131740d6e55284.png" alt="" width="48" height="48" style="width: 48px; height: 48px; border-radius: 999px">
+        <img src="/assets/logo-160.webp" alt="" width="48" height="48" style="width: 48px; height: 48px; border-radius: 999px">
         <span style="font-weight: 800; font-stretch: 88%; font-size: 22px; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap">FG Papelaria</span>
       </a>
       <nav aria-label="Principal" style="display: flex; align-items: center; gap: 28px; font-weight: 600; font-size: 15px">
@@ -69,10 +89,12 @@ input,select,textarea,button{font:inherit;color:inherit}
           </a>
         </div>
         <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 600">
-          <span style="display: inline-flex; align-items: center; gap: 6px">
-            <svg role="img" aria-label="Estrela" width="18" height="18" viewBox="0 0 24 24" fill="#D7141A"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"></path></svg>
-            4,5 no Google · 40 avaliações
-          </span>
+          <sc-if value="{{temNota}}" hint-placeholder-val="{{ true }}">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=FG+Papelaria+R.+Carir%C3%A9+416+Novo+Aleixo+Manaus" style="display: inline-flex; align-items: center; gap: 6px; color: #161616; text-decoration: none">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#D7141A"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"></path></svg>
+              {{notaTexto}}
+            </a>
+          </sc-if>
           <span style="display: inline-flex; align-items: center; gap: 6px">
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path></svg>
             Crédito, débito e aproximação
@@ -82,7 +104,7 @@ input,select,textarea,button{font:inherit;color:inherit}
 
       <aside aria-label="Informações da loja" style="flex: 1 1 340px; max-width: 420px; min-width: 0; background: #FFE500; border-radius: 6px; padding: 32px 30px 30px; transform: rotate(-1.5deg); box-shadow: 0 22px 40px rgba(22, 22, 22, 0.18), 0 2px 4px rgba(22, 22, 22, 0.08)">
         <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 22px">
-          <img src="./assets/c08609482cfc01a3cb131740d6e55284.png" alt="Logo FG Papelaria" width="76" height="76" style="width: 76px; height: 76px; border-radius: 999px; flex-shrink: 0; border: 2px solid #161616">
+          <img src="/assets/logo-160.webp" alt="Logo FG Papelaria" width="76" height="76" style="width: 76px; height: 76px; border-radius: 999px; flex-shrink: 0; border: 2px solid #161616">
           <div>
             <p style="margin: 0; font-weight: 800; font-stretch: 88%; font-size: 24px; line-height: 1.1; text-transform: uppercase">FG Papelaria</p>
             <p style="margin: 0; color: #3D3A10; font-size: 15px">Novo Aleixo · Manaus</p>
@@ -128,7 +150,7 @@ input,select,textarea,button{font:inherit;color:inherit}
         <sc-for list="{{produtos}}" as="p" hint-placeholder-count="8">
           <article class="card" style="display: flex; flex-direction: column; border: 1px solid #DCDCD6; border-radius: 16px; overflow: hidden; background: #FFFFFF">
             <sc-if value="{{p.temFoto}}" hint-placeholder-val="{{ false }}">
-              <img src="{{p.foto}}" alt="{{p.nome}}" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #F2F2EE">
+              <img src="{{p.foto}}" alt="{{p.nome}}" loading="lazy" decoding="async" width="400" height="300" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #F2F2EE">
             </sc-if>
             <sc-if value="{{p.semFoto}}" hint-placeholder-val="{{ true }}">
               <div style="{{p.tile}}">
@@ -217,7 +239,7 @@ input,select,textarea,button{font:inherit;color:inherit}
   <footer id="contato" style="background: #161616; color: #E4E4DE">
     <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 32px; font-size: 15px">
       <div>
-        <img src="./assets/c08609482cfc01a3cb131740d6e55284.png" alt="Logo FG Papelaria" width="72" height="72" style="width: 72px; height: 72px; border-radius: 999px; margin-bottom: 12px">
+        <img src="/assets/logo-160.webp" alt="Logo FG Papelaria" width="72" height="72" loading="lazy" style="width: 72px; height: 72px; border-radius: 999px; margin-bottom: 12px">
         <p style="margin: 0">Sempre colaborando para seu dia a dia.</p>
       </div>
       <div>
@@ -227,22 +249,32 @@ input,select,textarea,button{font:inherit;color:inherit}
       </div>
       <div>
         <h3 style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFE500">Horário</h3>
-        <p style="margin: 0; font-variant-numeric: tabular-nums">Seg, ter, qui e sex: 7h às 17h55<br>Quarta: 7h às 17h05<br>Sábado: 8h às 17h55<br>Domingo: fechado</p>
+        <p style="margin: 0; font-variant-numeric: tabular-nums"><sc-for list="{{horariosLinhas}}" as="h" hint-placeholder-count="4"><span style="display: block">{{h.texto}}</span></sc-for></p>
       </div>
       <div>
         <h3 style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFE500">Contato</h3>
-        <p style="margin: 0 0 6px"><a href="{{waGeral}}" style="font-weight: 600; color: #FFFFFF">WhatsApp (92) 98142-9039</a></p>
-        <p style="margin: 0"><a href="https://www.instagram.com/fgpapelariaa/" style="font-weight: 600; color: #FFFFFF">Instagram @fgpapelariaa</a></p>
+        <p style="margin: 0 0 6px"><a href="{{waGeral}}" style="font-weight: 600; color: #FFFFFF">WhatsApp {{foneTexto}}</a></p>
+        <p style="margin: 0"><a href="{{instagramUrl}}" style="font-weight: 600; color: #FFFFFF">Instagram {{instagramTexto}}</a></p>
       </div>
     </div>
-    <div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px 28px; border-top: 1px solid #3A3A36; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5B5AE">
-      <span>Cartão de crédito, débito e aproximação · Entrada acessível para cadeirantes</span>
+    <div style="max-width: 1200px; margin: 0 auto; padding: 18px 96px 28px 24px; border-top: 1px solid #3A3A36; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5B5AE">
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span>Cartão de crédito, débito e aproximação · Entrada acessível para cadeirantes</span>
+        <span>{{empresaTexto}} · <a href="/privacidade" style="color: #FFFFFF; font-weight: 600">Política de privacidade</a> · <a href="/termos" style="color: #FFFFFF; font-weight: 600">Termos de uso</a></span>
+      </div>
       <button type="button" onClick="{{irLogin}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0; background: none; border: 0; color: #FFFFFF; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
         Área do lojista
       </button>
     </div>
   </footer>
+
+  <sc-if value="{{mostrarAvisoCookies}}" hint-placeholder-val="{{ false }}">
+    <div role="region" aria-label="Aviso de cookies" style="position: fixed; left: 16px; right: 96px; bottom: 20px; z-index: 6; max-width: 560px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 16px; background: #FFFFFF; color: #161616; border: 2px solid #161616; border-radius: 14px; box-shadow: 0 14px 30px rgba(22, 22, 22, 0.2); font-size: 14px">
+      <p style="margin: 0; flex: 1 1 260px">Este site não usa cookies de rastreamento nem de publicidade. Saiba mais na <a href="/privacidade">Política de privacidade</a>.</p>
+      <button class="btn btn-ink" type="button" onClick="{{fecharAvisoCookies}}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #161616; color: #FFFFFF; font-weight: 700; cursor: pointer">Entendi</button>
+    </div>
+  </sc-if>
 
   <a href="{{waGeral}}" aria-label="Conversar no WhatsApp" style="position: fixed; right: 20px; bottom: 20px; z-index: 5; width: 60px; height: 60px; border-radius: 999px; background: #0F7A40; color: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(22, 22, 22, 0.28)">
     <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"></path></svg>
@@ -252,7 +284,7 @@ input,select,textarea,button{font:inherit;color:inherit}
 <sc-if value="{{emLogin}}" hint-placeholder-val="{{ false }}">
   <main class="papel" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 48px 20px; box-sizing: border-box">
     <form onSubmit="{{entrar}}" style="width: 100%; max-width: 400px; background: #FFFFFF; border: 2px solid #161616; border-radius: 20px; padding: 36px 32px; box-shadow: 0 22px 40px rgba(22, 22, 22, 0.14)">
-      <img src="./assets/c08609482cfc01a3cb131740d6e55284.png" alt="Logo FG Papelaria" width="64" height="64" style="width: 64px; height: 64px; border-radius: 999px; margin-bottom: 18px">
+      <img src="/assets/logo-160.webp" alt="Logo FG Papelaria" width="64" height="64" style="width: 64px; height: 64px; border-radius: 999px; margin-bottom: 18px">
       <h1 style="margin: 0 0 6px; font-weight: 900; font-stretch: 80%; font-size: 40px; line-height: 1; text-transform: uppercase">Área do <span class="mark">lojista</span></h1>
       <p style="margin: 0 0 28px; color: #4D4D4D">Entre para cadastrar e atualizar os produtos da vitrine.</p>
       <div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px">
@@ -266,7 +298,7 @@ input,select,textarea,button{font:inherit;color:inherit}
       <sc-if value="{{loginErro}}" hint-placeholder-val="{{ false }}">
         <p role="alert" style="margin: 0 0 16px; padding: 10px 12px; border-radius: 10px; background: #FDE3E3; color: #8F0E12; font-size: 15px; font-weight: 600">{{loginErro}}</p>
       </sc-if>
-      <button class="btn btn-ink" type="submit" style="width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: #161616; color: #FFFFFF; font-weight: 700; font-size: 17px; cursor: pointer">Entrar</button>
+      <button class="btn btn-ink" type="submit" style="width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: #161616; color: #FFFFFF; font-weight: 700; font-size: 17px; cursor: pointer">{{textoEntrar}}</button>
       <button type="button" onClick="{{irVitrine}}" style="display: block; margin: 16px auto 0; min-height: 44px; background: none; border: 0; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Voltar para o site</button>
     </form>
   </main>
@@ -276,7 +308,7 @@ input,select,textarea,button{font:inherit;color:inherit}
   <header style="background: #161616; color: #FFFFFF">
     <div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
       <div style="display: flex; align-items: center; gap: 12px">
-        <img src="./assets/c08609482cfc01a3cb131740d6e55284.png" alt="" width="44" height="44" style="width: 44px; height: 44px; border-radius: 999px">
+        <img src="/assets/logo-160.webp" alt="" width="44" height="44" style="width: 44px; height: 44px; border-radius: 999px">
         <span style="font-weight: 800; font-stretch: 88%; font-size: 20px; text-transform: uppercase">Painel da loja</span>
       </div>
       <div style="display: flex; align-items: center; gap: 8px">
@@ -304,7 +336,10 @@ input,select,textarea,button{font:inherit;color:inherit}
             </span>
           </sc-if>
         </label>
-        <input class="sr" id="campo-foto" type="file" accept="image/*" onChange="{{onFoto}}">
+        <sc-if value="{{form.temFoto}}" hint-placeholder-val="{{ false }}">
+          <button type="button" onClick="{{removerFoto}}" style="display: block; margin: -8px 0 18px; min-height: 36px; padding: 0; background: none; border: 0; color: #C21016; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Remover foto</button>
+        </sc-if>
+        <input class="sr" id="campo-foto" type="file" accept="image/jpeg,image/png,image/webp,image/gif" onChange="{{onFoto}}">
         <div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px">
           <label for="campo-nome" style="font-weight: 600; font-size: 15px">Nome do produto</label>
           <input class="campo" id="campo-nome" type="text" value="{{form.nome}}" onChange="{{onNome}}" placeholder="Ex.: Caderno universitário 10 matérias" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
@@ -375,43 +410,117 @@ input,select,textarea,button{font:inherit;color:inherit}
           </sc-for>
         </ul>
       </section>
+
+      <form onSubmit="{{salvarLoja}}" aria-labelledby="titulo-loja" style="flex: 1 1 100%; min-width: 0; background: #FFFFFF; border: 1px solid #DCDCD6; border-radius: 18px; padding: 28px">
+        <h2 id="titulo-loja" style="margin: 0 0 6px; font-weight: 900; font-stretch: 80%; font-size: 34px; line-height: 1; text-transform: uppercase">Dados da loja</h2>
+        <p style="margin: 0 0 20px; color: #4D4D4D">Aparecem no rodapé, na política de privacidade e para o Google. Deixe a nota do Google em branco se não tiver o número atualizado: não mostre avaliações que não sejam reais.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-razao" style="font-weight: 600; font-size: 15px">Razão social</label>
+            <input class="campo" id="loja-razao" type="text" value="{{lojaForm.razaoSocial}}" onChange="{{onLoja.razaoSocial}}" placeholder="Como está no CNPJ" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-cnpj" style="font-weight: 600; font-size: 15px">CNPJ</label>
+            <input class="campo" id="loja-cnpj" type="text" inputmode="numeric" value="{{lojaForm.cnpj}}" onChange="{{onLoja.cnpj}}" placeholder="00.000.000/0000-00" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-whats" style="font-weight: 600; font-size: 15px">WhatsApp (com DDI e DDD)</label>
+            <input class="campo" id="loja-whats" type="tel" value="{{lojaForm.whatsapp}}" onChange="{{onLoja.whatsapp}}" placeholder="5592981429039" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-insta" style="font-weight: 600; font-size: 15px">Instagram</label>
+            <input class="campo" id="loja-insta" type="text" value="{{lojaForm.instagram}}" onChange="{{onLoja.instagram}}" placeholder="fgpapelariaa" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-nota" style="font-weight: 600; font-size: 15px">Nota no Google</label>
+            <input class="campo" id="loja-nota" type="text" inputmode="decimal" value="{{lojaForm.googleNota}}" onChange="{{onLoja.googleNota}}" placeholder="Ex.: 4,5" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="loja-aval" style="font-weight: 600; font-size: 15px">Nº de avaliações no Google</label>
+            <input class="campo" id="loja-aval" type="text" inputmode="numeric" value="{{lojaForm.googleAvaliacoes}}" onChange="{{onLoja.googleAvaliacoes}}" placeholder="Ex.: 40" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #B9B9B2; border-radius: 10px; background: #FFFFFF">
+          </div>
+        </div>
+        <div aria-live="polite">
+          <sc-if value="{{lojaMsg}}" hint-placeholder-val="{{ false }}">
+            <p role="status" style="{{lojaMsgEstilo}}">{{lojaMsg}}</p>
+          </sc-if>
+        </div>
+        <button class="btn btn-ink" type="submit" style="margin-top: 20px; min-height: 50px; padding: 0 28px; border: 0; border-radius: 999px; background: #161616; color: #FFFFFF; font-weight: 700; font-size: 16px; cursor: pointer">{{textoSalvarLoja}}</button>
+      </form>
     </div>
   </main>
 </sc-if>
 </div>
 </x-dc>
+<noscript>
+  <h1>FG Papelaria</h1>
+  <p>Papelaria, informática, brinquedos, material de expediente, descartáveis, xerox, impressão, plastificação e encadernação no Novo Aleixo, em Manaus.</p>
+  <p>R. Cariré, 416 – Novo Aleixo, Manaus – AM, 69098-000. Seg, ter, qui e sex: 7h às 17h55 · Quarta: 7h às 17h05 · Sábado: 8h às 17h55 · Domingo: fechado.</p>
+  <p><a href="https://wa.me/5592981429039">WhatsApp (92) 98142-9039</a> · <a href="/privacidade">Política de privacidade</a> · <a href="/termos">Termos de uso</a></p>
+</noscript>
 <script type="text/x-dc" data-dc-script data-props='{"whatsapp":{"editor":"text","default":"5592981429039","section":"Loja"},"tela":{"editor":"enum","options":["vitrine","login","painel"],"default":"vitrine","section":"Protótipo"},"$preview":{"width":1280,"height":3700}}'>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    const base = [
-      ['Caderno universitário 10 matérias', 'Papelaria', 'Várias capas e estampas.'],
-      ['Canetas, lápis e marca-texto', 'Papelaria', 'Para a escola e o trabalho.'],
-      ['Cartolinas e papéis coloridos', 'Papelaria', 'Para trabalhos escolares.'],
-      ['Mouse e teclado', 'Informática', 'Com fio e sem fio.'],
-      ['Pen drive, cabos e carregadores', 'Informática', 'Acessórios para o dia a dia.'],
-      ['Massinha e brinquedos educativos', 'Brinquedos', 'Diversão para as crianças.'],
-      ['Jogos e quebra-cabeças', 'Brinquedos', 'Para presentear ou brincar em família.'],
-      ['Papel A4 (resma)', 'Material de expediente', 'Para escritório e escola.'],
-      ['Grampeador, clipes e pastas', 'Material de expediente', 'Tudo para organizar o escritório.'],
-      ['Envelopes e etiquetas', 'Material de expediente', 'Vários tamanhos.'],
-      ['Copos e pratos descartáveis', 'Descartáveis', 'Para festas e eventos.'],
-      ['Embalagens e sacolas', 'Descartáveis', 'Vários tamanhos.']
-    ];
-    this.nextId = base.length + 1;
     this.state = {
       tela: props.tela ?? 'vitrine', cat: 'Todos',
-      produtos: base.map((p, i) => ({ id: i + 1, nome: p[0], cat: p[1], desc: p[2], foto: '' })),
-      email: '', senha: '', loginErro: '',
-      form: this.vazio(), erro: '', aviso: '', removido: null
+      produtos: [], categorias: [], loja: null, carregando: true, erroCarga: '', usuario: null,
+      email: '', senha: '', loginErro: '', enviando: false,
+      form: this.vazio(), erro: '', aviso: '', removido: null,
+      avisoCookies: !this.lerLocal('fg_aviso_cookies'),
+      lojaForm: null, lojaMsg: '', lojaErro: false, salvandoLoja: false
     };
   }
-  vazio() { return { id: null, nome: '', cat: '', desc: '', foto: '' }; }
+  lerLocal(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+  gravarLocal(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* navegador sem storage */ } }
+  formLoja(loja) {
+    const l = loja || {};
+    return { razaoSocial: l.razaoSocial || '', cnpj: l.cnpj || '', whatsapp: l.whatsapp || '', instagram: l.instagram || '', googleNota: l.googleNota || '', googleAvaliacoes: l.googleAvaliacoes || '' };
+  }
+  vazio() { return { id: null, nome: '', cat: '', desc: '', foto: '', arquivo: null, removerFoto: false }; }
+  async api(caminho, opcoes) {
+    const o = Object.assign({ credentials: 'same-origin' }, opcoes || {});
+    if (o.json !== undefined) { o.headers = { 'Content-Type': 'application/json' }; o.body = JSON.stringify(o.json); delete o.json; }
+    const r = await fetch('/api' + caminho, o);
+    if (r.status === 204) return null;
+    const dado = await r.json().catch(() => ({}));
+    if (!r.ok) { const e = new Error(dado.erro || 'Não foi possível concluir. Tente de novo.'); e.status = r.status; throw e; }
+    return dado;
+  }
+  componentDidMount() {
+    this.carregar();
+    this.api('/auth/me').then((d) => {
+      this.setState({ usuario: d.usuario });
+      if (!d.usuario && this.state.tela === 'painel') this.setState({ tela: 'login' });
+    }, () => {
+      if (this.state.tela === 'painel') this.setState({ tela: 'login' });
+    });
+  }
+  async carregar() {
+    try {
+      const [loja, categorias, produtos] = await Promise.all([this.api('/loja'), this.api('/categorias'), this.api('/produtos')]);
+      this.setState({ loja, categorias, produtos: produtos.map((p) => this.doServidor(p)), carregando: false, erroCarga: '' });
+    } catch (e) {
+      this.setState({ carregando: false, erroCarga: 'Não foi possível carregar os produtos agora.' });
+    }
+  }
+  async recarregarProdutos() {
+    const produtos = await this.api('/produtos');
+    this.setState({ produtos: produtos.map((p) => this.doServidor(p)) });
+  }
+  doServidor(p) { return { id: p.id, nome: p.nome, cat: p.categoria.nome, desc: p.descricao, foto: p.foto }; }
   componentDidUpdate(prev) {
     if (prev.tela !== this.props.tela && this.props.tela) this.setState({ tela: this.props.tela });
   }
+  sessaoExpirou(e) {
+    if (e && e.status === 401) { this.setState({ tela: 'login', usuario: null, loginErro: 'Sua sessão expirou. Entre de novo.' }); return true; }
+    return false;
+  }
   status() {
-    const sched = [null, [420, 1075], [420, 1075], [420, 1025], [420, 1075], [420, 1075], [480, 1075]];
+    const padrao = [null, [420, 1075], [420, 1075], [420, 1025], [420, 1075], [420, 1075], [480, 1075]];
+    const sched = padrao.slice();
+    const hs = this.state.loja && this.state.loja.horarios;
+    if (hs && hs.length) hs.forEach((h) => { sched[h.dia] = h.abre === null ? null : [h.abre, h.fecha]; });
     const dias = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
     const fmt = (m) => Math.floor(m / 60) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '');
     let now;
@@ -421,75 +530,146 @@ class Component extends DCLogic {
     let detalhe;
     if (aberto) detalhe = 'fecha às ' + fmt(hoje[1]);
     else if (hoje && m < hoje[0]) detalhe = 'abre hoje às ' + fmt(hoje[0]);
-    else {
+    else if (sched.some(Boolean)) {
       let k = 1; while (!sched[(d + k) % 7]) k++;
       const nd = (d + k) % 7;
       detalhe = 'abre ' + (k === 1 ? 'amanhã' : dias[nd]) + ' às ' + fmt(sched[nd][0]);
-    }
+    } else detalhe = 'sem horário definido';
+    // Rodapé: agrupa dias com o mesmo horário (seg..sáb, depois domingo)
+    const curto = ['Domingo', 'Seg', 'Ter', 'Quarta', 'Qui', 'Sex', 'Sábado'];
+    const ordem = [1, 2, 3, 4, 5, 6, 0];
+    const grupos = [];
+    ordem.forEach((i) => {
+      const chave = sched[i] ? sched[i].join('-') : 'x';
+      const g = grupos.find((x) => x.chave === chave);
+      if (g) g.dias.push(i); else grupos.push({ chave, dias: [i] });
+    });
+    const juntar = (l) => l.length === 1 ? l[0] : l.slice(0, -1).join(', ') + ' e ' + l[l.length - 1];
+    const horariosLinhas = grupos.map((g) => {
+      const nomes = g.dias.map((i) => g.dias.length > 1 ? curto[i].toLowerCase().slice(0, 3) : curto[i]);
+      if (g.dias.length > 1) nomes[0] = nomes[0][0].toUpperCase() + nomes[0].slice(1);
+      const s = sched[g.dias[0]];
+      return { texto: juntar(nomes) + ': ' + (s ? fmt(s[0]) + ' às ' + fmt(s[1]) : 'fechado') };
+    });
     return {
       statusTexto: aberto ? 'Aberto agora' : 'Fechado agora', statusDetalhe: detalhe,
       statusDot: 'width: 12px; height: 12px; border-radius: 999px; flex-shrink: 0; background: ' + (aberto ? '#0F7A40' : '#C21016'),
-      horarioHoje: hoje ? fmt(hoje[0]) + ' às ' + fmt(hoje[1]) : 'fechado'
+      horarioHoje: hoje ? fmt(hoje[0]) + ' às ' + fmt(hoje[1]) : 'fechado',
+      horariosLinhas
     };
   }
   setForm(campo, valor) { this.setState((s) => ({ form: Object.assign({}, s.form, { [campo]: valor }), erro: '' })); }
+  irPainel() {
+    this.setState({ tela: 'painel', senha: '', loginErro: '', lojaForm: null, lojaMsg: '' });
+    window.scrollTo(0, 0);
+  }
   renderVals() {
     const s = this.state;
-    const num = String(this.props.whatsapp ?? '5592981429039').replace(/\D/g, '');
+    const loja = s.loja || {};
+    const num = String(loja.whatsapp || this.props.whatsapp || '5592981429039').replace(/\D/g, '');
+    const fone = num.length >= 12 ? '(' + num.slice(2, 4) + ') ' + num.slice(4, num.length - 4) + '-' + num.slice(-4) : num;
+    const insta = loja.instagram || 'fgpapelariaa';
     const wa = (msg) => 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
-    const tints = {
-      'Papelaria': ['#FFF6A8', '#3D3500'], 'Informática': ['#161616', '#FFE500'], 'Brinquedos': ['#FDE3E3', '#8F0E12'],
-      'Material de expediente': ['#ECECE6', '#2B2B2B'], 'Descartáveis': ['#E8EEF6', '#22364F']
-    };
-    const tint = (c) => tints[c] || ['#ECECE6', '#2B2B2B'];
+    const catInfo = {};
+    s.categorias.forEach((c) => { catInfo[c.nome] = c; });
+    const tint = (c) => catInfo[c] ? [catInfo[c].corFundo, catInfo[c].corTexto] : ['#ECECE6', '#2B2B2B'];
     const produtos = s.produtos.filter((p) => s.cat === 'Todos' || p.cat === s.cat).map((p) => ({
       nome: p.nome, cat: p.cat, desc: p.desc, foto: p.foto, temFoto: !!p.foto, semFoto: !p.foto,
       wa: wa('Olá! Vi "' + p.nome + '" no site da FG Papelaria e gostaria de saber o valor e a disponibilidade.'),
       tile: 'aspect-ratio: 4 / 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 13px; font-weight: 600; background: ' + tint(p.cat)[0] + '; color: ' + tint(p.cat)[1]
     }));
-    const labels = { 'Material de expediente': 'Mat. de expediente' };
-    const cats = ['Todos', 'Papelaria', 'Informática', 'Brinquedos', 'Material de expediente', 'Descartáveis'].map((c) => ({
-      label: labels[c] || c, pressed: c === s.cat ? 'true' : 'false',
-      pick: () => this.setState({ cat: c }),
+    const nomesCats = [{ nome: 'Todos', rotulo: 'Todos' }].concat(s.categorias);
+    const cats = nomesCats.map((c) => ({
+      label: c.rotulo || c.nome, pressed: c.nome === s.cat ? 'true' : 'false',
+      pick: () => this.setState({ cat: c.nome }),
       style: 'min-height: 44px; padding: 0 20px; border-radius: 999px; font-weight: 600; font-size: 15px; cursor: pointer; ' +
-        (c === s.cat ? 'background: #FFE500; color: #161616; border: 2px solid #161616' : 'background: #FFFFFF; color: #161616; border: 2px solid #D6D6D0')
+        (c.nome === s.cat ? 'background: #FFE500; color: #161616; border: 2px solid #161616' : 'background: #FFFFFF; color: #161616; border: 2px solid #D6D6D0')
     }));
     const lista = s.produtos.slice().reverse().map((p) => ({
       nome: p.nome, cat: p.cat, foto: p.foto, temFoto: !!p.foto, semFoto: !p.foto,
       semFotoAviso: p.foto ? '' : ' · sem foto',
       thumb: 'width: 64px; height: 64px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: ' + tint(p.cat)[0] + '; color: ' + tint(p.cat)[1],
       rotuloEditar: 'Editar ' + p.nome, rotuloExcluir: 'Excluir ' + p.nome,
-      editar: () => this.setState({ form: { id: p.id, nome: p.nome, cat: p.cat, desc: p.desc, foto: p.foto }, erro: '', aviso: '' }),
-      excluir: () => this.setState((st) => ({
-        produtos: st.produtos.filter((x) => x.id !== p.id), removido: p,
-        aviso: '“' + p.nome + '” foi excluído.', form: st.form.id === p.id ? this.vazio() : st.form
-      }))
+      editar: () => { this.setState({ form: { id: p.id, nome: p.nome, cat: p.cat, desc: p.desc, foto: p.foto, arquivo: null, removerFoto: false }, erro: '', aviso: '' }); window.scrollTo(0, 0); },
+      excluir: async () => {
+        try {
+          await this.api('/admin/produtos/' + p.id, { method: 'DELETE' });
+          this.setState((st) => ({
+            produtos: st.produtos.filter((x) => x.id !== p.id), removido: p,
+            aviso: '“' + p.nome + '” foi excluído.', form: st.form.id === p.id ? this.vazio() : st.form
+          }));
+        } catch (e) { if (!this.sessaoExpirou(e)) this.setState({ aviso: e.message, removido: null }); }
+      }
     }));
     const sv = (x) => wa('Olá! Gostaria de um orçamento de ' + x + ' na FG Papelaria.');
+    const lf = s.lojaForm || this.formLoja(s.loja);
+    const onLoja = {};
+    ['razaoSocial', 'cnpj', 'whatsapp', 'instagram', 'googleNota', 'googleAvaliacoes'].forEach((k) => {
+      onLoja[k] = (e) => { const v = e.target.value; this.setState((st) => ({ lojaForm: Object.assign({}, st.lojaForm || this.formLoja(st.loja), { [k]: v }), lojaMsg: '' })); };
+    });
+    const nAval = Number(loja.googleAvaliacoes || 0);
     const f = s.form;
+    const contagem = s.carregando ? 'Carregando…' : s.erroCarga ? s.erroCarga : produtos.length + (produtos.length === 1 ? ' item' : ' itens');
     return Object.assign(this.status(), {
       emVitrine: s.tela === 'vitrine', emLogin: s.tela === 'login', emPainel: s.tela === 'painel',
-      cats, produtos, lista, listaVazia: s.produtos.length === 0,
-      contagem: produtos.length + (produtos.length === 1 ? ' item' : ' itens'),
+      cats, produtos, lista, listaVazia: !s.carregando && s.produtos.length === 0,
+      contagem,
       totalTexto: s.produtos.length + (s.produtos.length === 1 ? ' produto' : ' produtos'),
+      temNota: !!(loja.googleNota && nAval),
+      notaTexto: (loja.googleNota || '') + ' no Google · ' + nAval + (nAval === 1 ? ' avaliação' : ' avaliações'),
+      empresaTexto: (loja.razaoSocial || 'FG Papelaria') + (loja.cnpj ? ' · CNPJ ' + loja.cnpj : ''),
+      mostrarAvisoCookies: s.avisoCookies && s.tela === 'vitrine',
+      fecharAvisoCookies: () => { this.gravarLocal('fg_aviso_cookies', '1'); this.setState({ avisoCookies: false }); },
+      lojaForm: lf, onLoja, lojaMsg: s.lojaMsg,
+      lojaMsgEstilo: 'margin: 16px 0 0; padding: 10px 12px; border-radius: 10px; font-size: 15px; font-weight: 600; ' + (s.lojaErro ? 'background: #FDE3E3; color: #8F0E12' : 'background: #FFE500; color: #161616'),
+      textoSalvarLoja: s.salvandoLoja ? 'Salvando…' : 'Salvar dados da loja',
+      salvarLoja: async (e) => {
+        e.preventDefault();
+        if (s.salvandoLoja) return;
+        this.setState({ salvandoLoja: true, lojaMsg: '' });
+        try {
+          const nova = await this.api('/admin/loja', { method: 'PUT', json: lf });
+          this.setState({ loja: nova, lojaForm: null, salvandoLoja: false, lojaErro: false, lojaMsg: 'Dados da loja salvos.' });
+        } catch (err) {
+          this.setState({ salvandoLoja: false });
+          if (!this.sessaoExpirou(err)) this.setState({ lojaErro: true, lojaMsg: err.message });
+        }
+      },
+      foneTexto: fone, instagramUrl: 'https://www.instagram.com/' + insta + '/', instagramTexto: '@' + insta,
       waGeral: wa('Olá! Vim pelo site da FG Papelaria e gostaria de tirar uma dúvida.'),
       waLista: wa('Olá! Quero enviar minha lista de material para a FG Papelaria separar.'),
       waXerox: sv('xerox'), waImpressao: sv('impressão'), waPlast: sv('plastificação'), waEnc: sv('encadernação'),
-      irLogin: () => { this.setState({ tela: s.tela === 'painel' ? 'painel' : 'login', loginErro: '' }); window.scrollTo(0, 0); },
+      irLogin: () => {
+        if (s.usuario) this.irPainel();
+        else { this.setState({ tela: 'login', loginErro: '' }); window.scrollTo(0, 0); }
+      },
       irVitrine: () => { this.setState({ tela: 'vitrine' }); window.scrollTo(0, 0); },
       email: s.email, senha: s.senha, loginErro: s.loginErro,
+      textoEntrar: s.enviando && s.tela === 'login' ? 'Entrando…' : 'Entrar',
       onEmail: (e) => this.setState({ email: e.target.value, loginErro: '' }),
       onSenha: (e) => this.setState({ senha: e.target.value, loginErro: '' }),
-      entrar: (e) => {
+      entrar: async (e) => {
         e.preventDefault();
+        if (s.enviando) return;
         if (!s.email.trim() || !s.senha) { this.setState({ loginErro: 'Preencha o e-mail e a senha para entrar.' }); return; }
-        this.setState({ tela: 'painel', senha: '', loginErro: '' }); window.scrollTo(0, 0);
+        this.setState({ enviando: true });
+        try {
+          const d = await this.api('/auth/login', { method: 'POST', json: { email: s.email.trim(), senha: s.senha } });
+          this.setState({ usuario: d.usuario, enviando: false });
+          this.irPainel();
+        } catch (err) {
+          this.setState({ loginErro: err.message, senha: '', enviando: false });
+        }
       },
-      sair: () => { this.setState({ tela: 'login', email: '', senha: '', form: this.vazio(), aviso: '', erro: '' }); window.scrollTo(0, 0); },
+      sair: async () => {
+        try { await this.api('/auth/logout', { method: 'POST' }); } catch (e) { /* sai mesmo assim */ }
+        this.setState({ tela: 'login', usuario: null, email: '', senha: '', form: this.vazio(), aviso: '', erro: '', removido: null });
+        window.scrollTo(0, 0);
+      },
       form: Object.assign({}, f, { temFoto: !!f.foto, semFoto: !f.foto }),
       editando: f.id !== null,
       tituloForm: f.id !== null ? 'Editar produto' : 'Novo produto',
-      textoSalvar: f.id !== null ? 'Salvar alterações' : 'Cadastrar produto',
+      textoSalvar: s.enviando && s.tela === 'painel' ? 'Salvando…' : f.id !== null ? 'Salvar alterações' : 'Cadastrar produto',
       erro: s.erro, aviso: s.aviso, podeDesfazer: !!s.removido && s.aviso.indexOf('excluído') > -1,
       onNome: (e) => this.setForm('nome', e.target.value),
       onCat: (e) => this.setForm('cat', e.target.value),
@@ -498,24 +678,48 @@ class Component extends DCLogic {
         const arq = e.target.files && e.target.files[0];
         if (!arq) return;
         if (!/^image\//.test(arq.type)) { this.setState({ erro: 'Esse arquivo não é uma imagem. Escolha uma foto JPG ou PNG.' }); return; }
+        if (arq.size > 8 * 1024 * 1024) { this.setState({ erro: 'A foto é muito grande. O limite é 8 MB.' }); return; }
         const r = new FileReader();
-        r.onload = () => this.setForm('foto', r.result);
+        r.onload = () => this.setState((st) => ({ form: Object.assign({}, st.form, { foto: r.result, arquivo: arq, removerFoto: false }), erro: '' }));
         r.readAsDataURL(arq);
+        e.target.value = '';
       },
-      salvar: (e) => {
+      removerFoto: () => this.setState((st) => ({ form: Object.assign({}, st.form, { foto: '', arquivo: null, removerFoto: true }) })),
+      salvar: async (e) => {
         e.preventDefault();
+        if (s.enviando) return;
         if (!f.nome.trim()) { this.setState({ erro: 'Dê um nome ao produto.' }); return; }
         if (!f.cat) { this.setState({ erro: 'Escolha a categoria do produto.' }); return; }
-        const dado = { nome: f.nome.trim(), cat: f.cat, desc: f.desc.trim(), foto: f.foto };
-        if (f.id !== null) {
-          this.setState((st) => ({ produtos: st.produtos.map((x) => x.id === f.id ? Object.assign({ id: x.id }, dado) : x), form: this.vazio(), erro: '', removido: null, aviso: 'Alterações salvas. A vitrine já foi atualizada.' }));
-        } else {
-          const id = this.nextId++;
-          this.setState((st) => ({ produtos: st.produtos.concat([Object.assign({ id }, dado)]), form: this.vazio(), erro: '', removido: null, aviso: '“' + dado.nome + '” cadastrado. Ele já aparece na vitrine.' }));
+        const corpo = new FormData();
+        corpo.append('nome', f.nome.trim());
+        corpo.append('categoria', f.cat);
+        corpo.append('descricao', f.desc.trim());
+        if (f.arquivo) corpo.append('foto', f.arquivo);
+        else if (f.removerFoto) corpo.append('removerFoto', '1');
+        this.setState({ enviando: true });
+        try {
+          const editando = f.id !== null;
+          const p = await this.api(editando ? '/admin/produtos/' + f.id : '/admin/produtos', { method: editando ? 'PUT' : 'POST', body: corpo });
+          await this.recarregarProdutos();
+          this.setState({
+            form: this.vazio(), erro: '', removido: null, enviando: false,
+            aviso: editando ? 'Alterações salvas. A vitrine já foi atualizada.' : '“' + p.nome + '” cadastrado. Ele já aparece na vitrine.'
+          });
+        } catch (err) {
+          this.setState({ enviando: false });
+          if (!this.sessaoExpirou(err)) this.setState({ erro: err.message });
         }
       },
       cancelar: () => this.setState({ form: this.vazio(), erro: '' }),
-      desfazer: () => this.setState((st) => ({ produtos: st.produtos.concat([st.removido]).sort((a, b) => a.id - b.id), removido: null, aviso: 'Produto restaurado.' }))
+      desfazer: async () => {
+        const p = s.removido;
+        if (!p) return;
+        try {
+          await this.api('/admin/produtos/' + p.id + '/restaurar', { method: 'POST' });
+          await this.recarregarProdutos();
+          this.setState({ removido: null, aviso: 'Produto restaurado.' });
+        } catch (err) { if (!this.sessaoExpirou(err)) this.setState({ aviso: err.message, removido: null }); }
+      }
     });
   }
 }
