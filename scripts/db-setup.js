@@ -3,7 +3,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import mysql from 'mysql2/promise';
-import { config } from '../server/config.js';
+import { config, dbLocal } from '../server/config.js';
 
 const nomeBanco = config.db.database;
 if (!/^[A-Za-z0-9_]+$/.test(nomeBanco)) throw new Error('DB_NAME só pode ter letras, números e _.');
@@ -27,7 +27,9 @@ const PRODUTOS_INICIAIS = [
 // O servidor usa o usuário do app (DB_USER), que recebe apenas as permissões abaixo.
 const ADMIN_USER = process.env.DB_ADMIN_USER || 'root';
 const ADMIN_PASSWORD = process.env.DB_ADMIN_PASSWORD ?? '';
-const APP_HOST = process.env.DB_APP_HOST || 'localhost';
+// Banco na mesma máquina: o app só entra por localhost. Banco em outro servidor (Railway): de qualquer host,
+// sempre com a senha forte do app e só com as permissões abaixo.
+const APP_HOST = process.env.DB_APP_HOST || (dbLocal ? 'localhost' : '%');
 const APP_USER = config.db.user;
 
 // Regras de acesso por tabela para o usuário do app (princípio do menor privilégio).

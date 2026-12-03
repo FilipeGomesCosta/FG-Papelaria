@@ -168,6 +168,38 @@ Use um banco separado: os testes criam e apagam dados.
 $env:DB_NAME="fg_papelaria_teste"; npm run db:setup; npm test
 ```
 
+## Hospedar no Railway (pelo navegador)
+
+1. Crie uma conta em https://railway.com usando **Login com GitHub**.
+2. **New Project → Deploy from GitHub repo →** escolha `FG-Papelaria`.
+   A primeira tentativa vai falhar por falta de variáveis; é normal.
+3. No projeto: **+ Create → Database → MySQL**. Deixe o serviço com o nome
+   **MySQL** (as variáveis abaixo usam esse nome).
+4. No seu PC, rode `npm run railway:variaveis`. No serviço do site, abra
+   **Variables → Raw Editor**, cole o bloco gerado e salve.
+5. No serviço do site, em **Settings**:
+   - **Pre-deploy Command:** `npm run db:setup`
+   - **Healthcheck Path:** `/api/saude`
+   - **Networking → Generate Domain** (gera `algo.up.railway.app`)
+6. Clique com o botão direito no serviço do site → **Attach Volume** → mount
+   path `/data`. As fotos dos produtos ficam nele; sem o volume, elas somem a
+   cada atualização.
+7. **Deploy**. Quando ficar verde, abra o domínio gerado.
+
+Depois:
+- **Domínio próprio:** Settings → Networking → Custom Domain, e crie no
+  Registro.br o registro CNAME que o Railway mostrar. Depois adicione a
+  variável `SITE_URL=https://seudominio.com.br`.
+- **Atualizar o site:** basta enviar para a `main` no GitHub; o Railway
+  publica sozinho.
+- **Backup:** o serviço MySQL do Railway tem a aba Backups. As fotos ficam no
+  volume.
+
+O app reconhece o Railway sozinho: usa o domínio público gerado, grava as fotos
+no volume (`RAILWAY_VOLUME_MOUNT_PATH`) e conecta ao MySQL pela rede privada
+(`*.railway.internal`, criptografada). O usuário `fg_app` continua só com as
+permissões mínimas.
+
 ## Produção
 
 - `NODE_ENV=production` (o cookie de sessão passa a exigir HTTPS e o

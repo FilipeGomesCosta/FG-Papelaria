@@ -18,19 +18,28 @@ function obrigatorio(nome, { min = 1 } = {}) {
 
 // Conexão segura com o MySQL:
 // - DB_SSL_CA definido: TLS verificando o certificado do servidor com essa CA;
-// - banco remoto: TLS verificando o certificado pelas CAs do sistema;
-// - banco na mesma máquina (localhost): sem TLS, a chave RSA do servidor pode ser lida (não passa pela rede).
+// - mesma máquina (localhost) ou rede privada do Railway (*.railway.internal, já criptografada
+//   por túnel WireGuard): sem TLS, a chave RSA do servidor pode ser lida com segurança;
+// - qualquer outro banco remoto: TLS verificando o certificado pelas CAs do sistema.
 const dbHost = process.env.DB_HOST || 'localhost';
-const dbLocal = ['localhost', '127.0.0.1', '::1'].includes(dbHost);
+export const dbLocal = ['localhost', '127.0.0.1', '::1'].includes(dbHost);
+const dbRedePrivada = dbLocal || dbHost.endsWith('.railway.internal');
 const dbSeguranca = process.env.DB_SSL_CA
   ? { ssl: { ca: fs.readFileSync(process.env.DB_SSL_CA, 'utf8'), rejectUnauthorized: true } }
-  : dbLocal ? { allowPublicKeyRetrieval: true } : { ssl: { rejectUnauthorized: true } };
+  : dbRedePrivada ? { allowPublicKeyRetrieval: true } : { ssl: { rejectUnauthorized: true } };
+
+// No Railway, as fotos ficam no volume persistente (senão somem a cada atualização).
+const pastaUploads = process.env.UPLOAD_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || 'uploads';
+// Endereço público: SITE_URL ou, no Railway, o domínio gerado para o serviço.
+const siteUrl = process.env.SITE_URL
+  || (process.env.RAILWAY_PUBLIC_DOMAIN ? 'https://' + process.env.RAILWAY_PUBLIC_DOMAIN : '')
+  || `http://localhost:${process.env.PORT || 3000}`;
 
 export const config = {
   producao,
   porta: Number(process.env.PORT || 3000),
   raiz,
-  pastaUploads: path.resolve(raiz, process.env.UPLOAD_DIR || 'uploads'),
+  pastaUploads: path.resolve(raiz, pastaUploads),
   tamanhoMaxFotoMB: Math.min(Number(process.env.UPLOAD_MAX_MB || 8), 20),
   // Usuário do app: só os privilégios mínimos em cada tabela (criado pelo `npm run db:setup`).
   db: {
@@ -51,7 +60,7 @@ export const config = {
     email: (process.env.ADMIN_EMAIL || '').trim().toLowerCase(),
     senhaHash: process.env.ADMIN_SENHA_HASH || ''
   },
-  siteUrl: (process.env.SITE_URL || `http://localhost:${process.env.PORT || 3000}`).replace(/\/+$/, ''),
+  siteUrl: siteUrl.replace(/\/+$/, ''),
   googleVerificacao: process.env.GOOGLE_SITE_VERIFICATION || ''
 };
 

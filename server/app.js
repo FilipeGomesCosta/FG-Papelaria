@@ -35,7 +35,8 @@ export function criarApp() {
   // Em produção, força HTTPS (atrás de proxy que envia X-Forwarded-Proto).
   if (config.producao) {
     app.use((req, res, next) => {
-      if (req.secure || req.hostname === 'localhost') return next();
+      // /api/saude fica liberada para a verificação de saúde da hospedagem (feita por HTTP interno).
+      if (req.secure || req.hostname === 'localhost' || req.path === '/api/saude') return next();
       res.redirect(308, 'https://' + req.get('host') + req.originalUrl);
     });
   }
